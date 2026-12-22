@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bursa Görükle Kargo | Adres & Teslimat Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-shell">
+    <!-- Üst Başlık Çubuğu -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">
+                <div class="brand-badge">BG</div>
+                <div class="brand-text">
+                    <h1>BURSA GÖRÜKLE KARGO</h1>
+                    <p>Yapay Zeka Destekli Adres Çözümleme &amp; Teslimat Tahmin Sistemi</p>
+                </div>
+            </div>
+
+            <div class="topbar-meta">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    SİSTEM AKTİF &bull; BG-AI v1.2
+                </div>
+                <span class="meta-tag">Teslimat</span>
+                <span class="meta-tag">Lojistik</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ana Çalışma Alanı -->
+    <main class="workspace">
+        <div class="outer-panel">
+            <!-- 01: Adres Giriş Alanı -->
+            <section class="input-panel">
+                <label for="addressInput" class="section-label">
+                    <span class="label-accent"></span>
+                    01 // TESLİMAT ADRESİ GİRİŞİ
+                </label>
+
+                <textarea
+                    id="addressInput"
+                    placeholder="Görükle Mh. Üniv. 1. Cd. KYK Yurdu Nilüfer / BURSA"
+                ></textarea>
+
+                <button type="button" id="checkBtn" class="btn-primary">
+                    ADRESİ DÜZENLE VE TESLİM GÜNÜNÜ GÖSTER &rarr;
+                </button>
+            </section>
+
+            <!-- Ayırıcı -->
+            <div class="divider">
+                <span class="divider-text">[ &bull; YAPAY ZEKA ÇÖZÜMLEME SONUÇLARI &bull; ]</span>
+            </div>
+
+            <!-- 02: Sonuç Kartları (Backend ekibinin veri basacağı ID'ler) -->
+            <section class="results-grid" id="resultArea">
+                <div class="result-card delivery-card">
+                    <span class="delivery-badge">TAHMİNİ TESLİM GÜNÜ</span>
+                    <div class="delivery-value" id="deliveryDay">Yarın (Çarşamba)</div>
+                    <div class="delivery-meta">23 Aralık &bull; Tahmini 1 İş Günü &bull; Görükle Şube Dağıtım</div>
+                    <div class="progress-track" aria-hidden="true">
+                        <div class="progress-fill">
+                            <span class="progress-thumb"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-card address-card">
+                    <span class="card-label">TEMİZLENMİŞ STANDART ADRES</span>
+                    <div class="address-value" id="cleanAddress">
+                        Görükle Mahallesi, Üniversite 1. Caddesi, KYK Yurdu, Nilüfer / Bursa
+                    </div>
+                    <div class="verified-pill">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <circle cx="8" cy="8" r="7" fill="#70b386"/>
+                            <path d="M5 8.2L7.1 10.2L11.2 6" stroke="#121211" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Doğrulandı %98</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="corner-mark left" aria-hidden="true"></span>
+            <p>Bursa Görükle Kargo &bull; Yapay Zeka Dersi Projesi &bull; Arayüz Modülü &bull; 2026</p>
+            <span class="corner-mark right" aria-hidden="true"></span>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
