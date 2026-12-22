@@ -1,0 +1,434 @@
+:root {
+    --bg-canvas: #0d0d0c;
+    --bg-topbar: #121211;
+    --bg-outer: #111110;
+    --bg-panel: #151513;
+    --bg-input: #141412;
+    --bg-delivery: #1c1a16;
+    --bg-address: #161614;
+
+    --border-subtle: #242421;
+    --border-card: #2c2c28;
+    --border-warm: #332e24;
+
+    --text-primary: #f4f4f0;
+    --text-secondary: #cfcfc8;
+    --text-muted: #8a8a82;
+    --text-dim: #6e6e67;
+
+    --accent-ivory: #f2f2ee;
+    --accent-yellow: #eae882;
+    --accent-amber: #c98630;
+    --accent-sage: #70b386;
+
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --radius-sm: 7px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100vh;
+}
+
+.page-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Üst Başlık Çubuğu */
+.topbar {
+    background-color: var(--bg-topbar);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 16px 28px;
+}
+
+.topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-badge {
+    width: 44px;
+    height: 44px;
+    background-color: var(--accent-ivory);
+    color: #111110;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand-text h1 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text-primary);
+}
+
+.brand-text p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.topbar-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.status-pill,
+.meta-tag {
+    background-color: #171715;
+    border: 1px solid var(--border-card);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.3px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--accent-sage);
+}
+
+/* Ana Çalışma Alanı */
+.workspace {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 36px 24px;
+}
+
+.outer-panel {
+    width: 100%;
+    max-width: 1040px;
+    background-color: var(--bg-outer);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 26px;
+}
+
+/* Adres Giriş Kartı */
+.input-panel {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-md);
+    padding: 24px;
+}
+
+.section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.label-accent {
+    width: 4px;
+    height: 14px;
+    border-radius: 2px;
+    background-color: var(--accent-yellow);
+    display: inline-block;
+}
+
+textarea {
+    width: 100%;
+    min-height: 108px;
+    background-color: var(--bg-input);
+    border: 1px solid var(--border-card);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    color: var(--text-primary);
+    font-size: 0.96rem;
+    line-height: 1.5;
+    resize: vertical;
+    margin-bottom: 18px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+textarea::placeholder {
+    color: var(--text-muted);
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #4f4f48;
+    background-color: #181815;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: var(--accent-ivory);
+    color: #111110;
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 14px 20px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+}
+
+.btn-primary:active {
+    transform: translateY(1px);
+}
+
+/* Ayırıcı */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 28px 0 24px;
+    gap: 14px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px dashed #2e2e2a;
+}
+
+.divider-text {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+/* Sonuç Kartları */
+.results-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.result-card {
+    border-radius: var(--radius-md);
+    padding: 24px;
+    transition: border-color 0.2s;
+}
+
+.delivery-card {
+    background-color: var(--bg-delivery);
+    border: 1px solid var(--border-warm);
+}
+
+.delivery-card:hover {
+    border-color: #473f2f;
+}
+
+.delivery-badge {
+    display: inline-block;
+    background-color: var(--accent-yellow);
+    color: #1a1914;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+}
+
+.delivery-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.delivery-meta {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+/* İlerleme Çubuğu */
+.progress-track {
+    width: 100%;
+    height: 6px;
+    background-color: #2c2923;
+    border-radius: 999px;
+    position: relative;
+}
+
+.progress-fill {
+    width: 62%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent-amber), var(--accent-yellow));
+    position: relative;
+}
+
+.progress-thumb {
+    position: absolute;
+    right: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--bg-delivery);
+    border: 2px solid var(--accent-yellow);
+}
+
+/* Temizlenmiş Adres Kartı */
+.address-card {
+    background-color: var(--bg-address);
+    border: 1px solid var(--border-card);
+    display: flex;
+    flex-direction: column;
+}
+
+.address-card:hover {
+    border-color: #3f3f39;
+}
+
+.card-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+.address-value {
+    font-size: 1.02rem;
+    line-height: 1.55;
+    color: var(--text-primary);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.verified-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    margin-top: auto;
+    background-color: #1f1f1c;
+    border: 1px solid #30302b;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+}
+
+/* Alt Bilgi */
+.footer {
+    border-top: 1px solid var(--border-subtle);
+    padding: 18px 28px;
+}
+
+.footer-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer p {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    text-align: center;
+    flex: 1;
+}
+
+.corner-mark {
+    width: 10px;
+    height: 10px;
+    border-bottom: 1px solid #3a3a35;
+}
+
+.corner-mark.left {
+    border-left: 1px solid #3a3a35;
+}
+
+.corner-mark.right {
+    border-right: 1px solid #3a3a35;
+}
+
+/* Tablet ve Mobil Uyum */
+@media (max-width: 760px) {
+    .topbar,
+    .footer {
+        padding: 14px 18px;
+    }
+
+    .workspace {
+        padding: 20px 14px;
+    }
+
+    .outer-panel {
+        padding: 16px;
+    }
+
+    .input-panel,
+    .result-card {
+        padding: 18px;
+    }
+
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .delivery-value {
+        font-size: 1.45rem;
+    }
+
+    .divider-text {
+        white-space: normal;
+        text-align: center;
+    }
+}
