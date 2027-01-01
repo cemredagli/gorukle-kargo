@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bursa Görükle Kargo | Adres & Teslimat Paneli</title>
+    <title>Bursa Görükle Kargo | Adres &amp; Teslimat Paneli</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,7 +43,7 @@
 
                 <textarea
                     id="addressInput"
-                    placeholder="Görükle Mh. Üniv. 1. Cd. KYK Yurdu Nilüfer / BURSA"
+                    placeholder="Örn: Görükle Mh. Üniv. 1. Cd. KYK Yurdu Nilüfer / BURSA"
                 ></textarea>
 
                 <button type="button" id="checkBtn" class="btn-primary">
@@ -56,12 +56,12 @@
                 <span class="divider-text">[ &bull; YAPAY ZEKA ÇÖZÜMLEME SONUÇLARI &bull; ]</span>
             </div>
 
-            <!-- 02: Sonuç Kartları (Backend ekibinin veri basacağı ID'ler) -->
+            <!-- 02: Sonuç Kartları (Boş Başlangıç Durumu) -->
             <section class="results-grid" id="resultArea">
                 <div class="result-card delivery-card">
                     <span class="delivery-badge">TAHMİNİ TESLİM GÜNÜ</span>
-                    <div class="delivery-value" id="deliveryDay">Yarın (Çarşamba)</div>
-                    <div class="delivery-meta">23 Aralık &bull; Tahmini 1 İş Günü &bull; Görükle Şube Dağıtım</div>
+                    <div class="delivery-value" id="deliveryDay">-</div>
+                    <div class="delivery-meta" id="deliveryMeta">Sonuç için yukarıdan bir adres girin</div>
                     <div class="progress-track" aria-hidden="true">
                         <div class="progress-fill">
                             <span class="progress-thumb"></span>
@@ -72,14 +72,14 @@
                 <div class="result-card address-card">
                     <span class="card-label">TEMİZLENMİŞ STANDART ADRES</span>
                     <div class="address-value" id="cleanAddress">
-                        Görükle Mahallesi, Üniversite 1. Caddesi, KYK Yurdu, Nilüfer / Bursa
+                        Henüz analiz edilen bir adres yok.
                     </div>
-                    <div class="verified-pill">
+                    <div class="verified-pill" id="verifiedBadge">
                         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                             <circle cx="8" cy="8" r="7" fill="#70b386"/>
                             <path d="M5 8.2L7.1 10.2L11.2 6" stroke="#121211" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
-                        <span>Doğrulandı %98</span>
+                        <span>Doğrulama bekleniyor</span>
                     </div>
                 </div>
             </section>
@@ -95,6 +95,7 @@
         </div>
     </footer>
 </div>
+
 <script src="script.js"></script>
 </body>
 </html>
